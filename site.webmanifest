@@ -1,0 +1,41 @@
+{
+  "name": "Kirari",
+  "short_name": "Kirari",
+  "description": "Guía un haz de luz con espejos, divisores, filtros y portales hasta los cristales. Juego de puzles 3D gratis: 24 niveles y modo libre, sin instalar nada.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#cfe8ff",
+  "theme_color": "#4b63e8",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
